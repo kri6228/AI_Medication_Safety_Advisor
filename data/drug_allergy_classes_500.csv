@@ -1,0 +1,501 @@
+drug_name,allergy_class
+amoxicillin,penicillin
+amoxicillin hydrochloride,penicillin
+amoxicillin sodium,penicillin
+amoxicillin potassium,penicillin
+amoxicillin extended release,penicillin
+amoxicillin sustained release,penicillin
+amoxicillin tablet,penicillin
+amoxicillin capsule,penicillin
+amoxicillin injection,penicillin
+amoxicillin oral suspension,penicillin
+ampicillin,penicillin
+ampicillin hydrochloride,penicillin
+ampicillin sodium,penicillin
+ampicillin potassium,penicillin
+ampicillin extended release,penicillin
+ampicillin sustained release,penicillin
+ampicillin tablet,penicillin
+ampicillin capsule,penicillin
+ampicillin injection,penicillin
+ampicillin oral suspension,penicillin
+penicillin,penicillin
+penicillin hydrochloride,penicillin
+penicillin sodium,penicillin
+penicillin potassium,penicillin
+penicillin extended release,penicillin
+penicillin sustained release,penicillin
+penicillin tablet,penicillin
+penicillin capsule,penicillin
+penicillin injection,penicillin
+penicillin oral suspension,penicillin
+dicloxacillin,penicillin
+dicloxacillin hydrochloride,penicillin
+dicloxacillin sodium,penicillin
+dicloxacillin potassium,penicillin
+dicloxacillin extended release,penicillin
+dicloxacillin sustained release,penicillin
+dicloxacillin tablet,penicillin
+dicloxacillin capsule,penicillin
+dicloxacillin injection,penicillin
+dicloxacillin oral suspension,penicillin
+cloxacillin,penicillin
+cloxacillin hydrochloride,penicillin
+cloxacillin sodium,penicillin
+cloxacillin potassium,penicillin
+cloxacillin extended release,penicillin
+cloxacillin sustained release,penicillin
+cloxacillin tablet,penicillin
+cloxacillin capsule,penicillin
+cloxacillin injection,penicillin
+cloxacillin oral suspension,penicillin
+flucloxacillin,penicillin
+flucloxacillin hydrochloride,penicillin
+flucloxacillin sodium,penicillin
+flucloxacillin potassium,penicillin
+flucloxacillin extended release,penicillin
+flucloxacillin sustained release,penicillin
+flucloxacillin tablet,penicillin
+flucloxacillin capsule,penicillin
+flucloxacillin injection,penicillin
+flucloxacillin oral suspension,penicillin
+piperacillin,penicillin
+piperacillin hydrochloride,penicillin
+piperacillin sodium,penicillin
+piperacillin potassium,penicillin
+piperacillin extended release,penicillin
+piperacillin sustained release,penicillin
+piperacillin tablet,penicillin
+piperacillin capsule,penicillin
+piperacillin injection,penicillin
+piperacillin oral suspension,penicillin
+ticarcillin,penicillin
+ticarcillin hydrochloride,penicillin
+ticarcillin sodium,penicillin
+ticarcillin potassium,penicillin
+ticarcillin extended release,penicillin
+ticarcillin sustained release,penicillin
+ticarcillin tablet,penicillin
+ticarcillin capsule,penicillin
+ticarcillin injection,penicillin
+ticarcillin oral suspension,penicillin
+methicillin,penicillin
+methicillin hydrochloride,penicillin
+methicillin sodium,penicillin
+methicillin potassium,penicillin
+methicillin extended release,penicillin
+methicillin sustained release,penicillin
+methicillin tablet,penicillin
+methicillin capsule,penicillin
+methicillin injection,penicillin
+methicillin oral suspension,penicillin
+benzylpenicillin,penicillin
+benzylpenicillin hydrochloride,penicillin
+benzylpenicillin sodium,penicillin
+benzylpenicillin potassium,penicillin
+benzylpenicillin extended release,penicillin
+benzylpenicillin sustained release,penicillin
+benzylpenicillin tablet,penicillin
+benzylpenicillin capsule,penicillin
+benzylpenicillin injection,penicillin
+benzylpenicillin oral suspension,penicillin
+phenoxymethylpenicillin,penicillin
+phenoxymethylpenicillin hydrochloride,penicillin
+phenoxymethylpenicillin sodium,penicillin
+phenoxymethylpenicillin potassium,penicillin
+phenoxymethylpenicillin extended release,penicillin
+phenoxymethylpenicillin sustained release,penicillin
+phenoxymethylpenicillin tablet,penicillin
+phenoxymethylpenicillin capsule,penicillin
+phenoxymethylpenicillin injection,penicillin
+phenoxymethylpenicillin oral suspension,penicillin
+cefixime,cephalosporin
+cefixime hydrochloride,cephalosporin
+cefixime sodium,cephalosporin
+cefixime potassium,cephalosporin
+cefixime extended release,cephalosporin
+cefixime sustained release,cephalosporin
+cefixime tablet,cephalosporin
+cefixime capsule,cephalosporin
+cefixime injection,cephalosporin
+cefixime oral suspension,cephalosporin
+ceftriaxone,cephalosporin
+ceftriaxone hydrochloride,cephalosporin
+ceftriaxone sodium,cephalosporin
+ceftriaxone potassium,cephalosporin
+ceftriaxone extended release,cephalosporin
+ceftriaxone sustained release,cephalosporin
+ceftriaxone tablet,cephalosporin
+ceftriaxone capsule,cephalosporin
+ceftriaxone injection,cephalosporin
+ceftriaxone oral suspension,cephalosporin
+cefuroxime,cephalosporin
+cefuroxime hydrochloride,cephalosporin
+cefuroxime sodium,cephalosporin
+cefuroxime potassium,cephalosporin
+cefuroxime extended release,cephalosporin
+cefuroxime sustained release,cephalosporin
+cefuroxime tablet,cephalosporin
+cefuroxime capsule,cephalosporin
+cefuroxime injection,cephalosporin
+cefuroxime oral suspension,cephalosporin
+cephalexin,cephalosporin
+cephalexin hydrochloride,cephalosporin
+cephalexin sodium,cephalosporin
+cephalexin potassium,cephalosporin
+cephalexin extended release,cephalosporin
+cephalexin sustained release,cephalosporin
+cephalexin tablet,cephalosporin
+cephalexin capsule,cephalosporin
+cephalexin injection,cephalosporin
+cephalexin oral suspension,cephalosporin
+cefepime,cephalosporin
+cefepime hydrochloride,cephalosporin
+cefepime sodium,cephalosporin
+cefepime potassium,cephalosporin
+cefepime extended release,cephalosporin
+cefepime sustained release,cephalosporin
+cefepime tablet,cephalosporin
+cefepime capsule,cephalosporin
+cefepime injection,cephalosporin
+cefepime oral suspension,cephalosporin
+cefazolin,cephalosporin
+cefazolin hydrochloride,cephalosporin
+cefazolin sodium,cephalosporin
+cefazolin potassium,cephalosporin
+cefazolin extended release,cephalosporin
+cefazolin sustained release,cephalosporin
+cefazolin tablet,cephalosporin
+cefazolin capsule,cephalosporin
+cefazolin injection,cephalosporin
+cefazolin oral suspension,cephalosporin
+cefotaxime,cephalosporin
+cefotaxime hydrochloride,cephalosporin
+cefotaxime sodium,cephalosporin
+cefotaxime potassium,cephalosporin
+cefotaxime extended release,cephalosporin
+cefotaxime sustained release,cephalosporin
+cefotaxime tablet,cephalosporin
+cefotaxime capsule,cephalosporin
+cefotaxime injection,cephalosporin
+cefotaxime oral suspension,cephalosporin
+cefoperazone,cephalosporin
+cefoperazone hydrochloride,cephalosporin
+cefoperazone sodium,cephalosporin
+cefoperazone potassium,cephalosporin
+cefoperazone extended release,cephalosporin
+cefoperazone sustained release,cephalosporin
+cefoperazone tablet,cephalosporin
+cefoperazone capsule,cephalosporin
+cefoperazone injection,cephalosporin
+cefoperazone oral suspension,cephalosporin
+cefadroxil,cephalosporin
+cefadroxil hydrochloride,cephalosporin
+cefadroxil sodium,cephalosporin
+cefadroxil potassium,cephalosporin
+cefadroxil extended release,cephalosporin
+cefadroxil sustained release,cephalosporin
+cefadroxil tablet,cephalosporin
+cefadroxil capsule,cephalosporin
+cefadroxil injection,cephalosporin
+cefadroxil oral suspension,cephalosporin
+ceftazidime,cephalosporin
+ceftazidime hydrochloride,cephalosporin
+ceftazidime sodium,cephalosporin
+ceftazidime potassium,cephalosporin
+ceftazidime extended release,cephalosporin
+ceftazidime sustained release,cephalosporin
+ceftazidime tablet,cephalosporin
+ceftazidime capsule,cephalosporin
+ceftazidime injection,cephalosporin
+ceftazidime oral suspension,cephalosporin
+cefpodoxime,cephalosporin
+cefpodoxime hydrochloride,cephalosporin
+cefpodoxime sodium,cephalosporin
+cefpodoxime potassium,cephalosporin
+cefpodoxime extended release,cephalosporin
+cefpodoxime sustained release,cephalosporin
+cefpodoxime tablet,cephalosporin
+cefpodoxime capsule,cephalosporin
+cefpodoxime injection,cephalosporin
+cefpodoxime oral suspension,cephalosporin
+azithromycin,macrolide
+azithromycin hydrochloride,macrolide
+azithromycin sodium,macrolide
+azithromycin potassium,macrolide
+azithromycin extended release,macrolide
+azithromycin sustained release,macrolide
+azithromycin tablet,macrolide
+azithromycin capsule,macrolide
+azithromycin injection,macrolide
+azithromycin oral suspension,macrolide
+clarithromycin,macrolide
+clarithromycin hydrochloride,macrolide
+clarithromycin sodium,macrolide
+clarithromycin potassium,macrolide
+clarithromycin extended release,macrolide
+clarithromycin sustained release,macrolide
+clarithromycin tablet,macrolide
+clarithromycin capsule,macrolide
+clarithromycin injection,macrolide
+clarithromycin oral suspension,macrolide
+erythromycin,macrolide
+erythromycin hydrochloride,macrolide
+erythromycin sodium,macrolide
+erythromycin potassium,macrolide
+erythromycin extended release,macrolide
+erythromycin sustained release,macrolide
+erythromycin tablet,macrolide
+erythromycin capsule,macrolide
+erythromycin injection,macrolide
+erythromycin oral suspension,macrolide
+roxithromycin,macrolide
+roxithromycin hydrochloride,macrolide
+roxithromycin sodium,macrolide
+roxithromycin potassium,macrolide
+roxithromycin extended release,macrolide
+roxithromycin sustained release,macrolide
+roxithromycin tablet,macrolide
+roxithromycin capsule,macrolide
+roxithromycin injection,macrolide
+roxithromycin oral suspension,macrolide
+telithromycin,macrolide
+telithromycin hydrochloride,macrolide
+telithromycin sodium,macrolide
+telithromycin potassium,macrolide
+telithromycin extended release,macrolide
+telithromycin sustained release,macrolide
+telithromycin tablet,macrolide
+telithromycin capsule,macrolide
+telithromycin injection,macrolide
+telithromycin oral suspension,macrolide
+spiramycin,macrolide
+spiramycin hydrochloride,macrolide
+spiramycin sodium,macrolide
+spiramycin potassium,macrolide
+spiramycin extended release,macrolide
+spiramycin sustained release,macrolide
+spiramycin tablet,macrolide
+spiramycin capsule,macrolide
+spiramycin injection,macrolide
+spiramycin oral suspension,macrolide
+ibuprofen,nsaid
+ibuprofen hydrochloride,nsaid
+ibuprofen sodium,nsaid
+ibuprofen potassium,nsaid
+ibuprofen extended release,nsaid
+ibuprofen sustained release,nsaid
+ibuprofen tablet,nsaid
+ibuprofen capsule,nsaid
+ibuprofen injection,nsaid
+ibuprofen oral suspension,nsaid
+naproxen,nsaid
+naproxen hydrochloride,nsaid
+naproxen sodium,nsaid
+naproxen potassium,nsaid
+naproxen extended release,nsaid
+naproxen sustained release,nsaid
+naproxen tablet,nsaid
+naproxen capsule,nsaid
+naproxen injection,nsaid
+naproxen oral suspension,nsaid
+diclofenac,nsaid
+diclofenac hydrochloride,nsaid
+diclofenac sodium,nsaid
+diclofenac potassium,nsaid
+diclofenac extended release,nsaid
+diclofenac sustained release,nsaid
+diclofenac tablet,nsaid
+diclofenac capsule,nsaid
+diclofenac injection,nsaid
+diclofenac oral suspension,nsaid
+ketorolac,nsaid
+ketorolac hydrochloride,nsaid
+ketorolac sodium,nsaid
+ketorolac potassium,nsaid
+ketorolac extended release,nsaid
+ketorolac sustained release,nsaid
+ketorolac tablet,nsaid
+ketorolac capsule,nsaid
+ketorolac injection,nsaid
+ketorolac oral suspension,nsaid
+indomethacin,nsaid
+indomethacin hydrochloride,nsaid
+indomethacin sodium,nsaid
+indomethacin potassium,nsaid
+indomethacin extended release,nsaid
+indomethacin sustained release,nsaid
+indomethacin tablet,nsaid
+indomethacin capsule,nsaid
+indomethacin injection,nsaid
+indomethacin oral suspension,nsaid
+meloxicam,nsaid
+meloxicam hydrochloride,nsaid
+meloxicam sodium,nsaid
+meloxicam potassium,nsaid
+meloxicam extended release,nsaid
+meloxicam sustained release,nsaid
+meloxicam tablet,nsaid
+meloxicam capsule,nsaid
+meloxicam injection,nsaid
+meloxicam oral suspension,nsaid
+piroxicam,nsaid
+piroxicam hydrochloride,nsaid
+piroxicam sodium,nsaid
+piroxicam potassium,nsaid
+piroxicam extended release,nsaid
+piroxicam sustained release,nsaid
+piroxicam tablet,nsaid
+piroxicam capsule,nsaid
+piroxicam injection,nsaid
+piroxicam oral suspension,nsaid
+etoricoxib,nsaid
+etoricoxib hydrochloride,nsaid
+etoricoxib sodium,nsaid
+etoricoxib potassium,nsaid
+etoricoxib extended release,nsaid
+etoricoxib sustained release,nsaid
+etoricoxib tablet,nsaid
+etoricoxib capsule,nsaid
+etoricoxib injection,nsaid
+etoricoxib oral suspension,nsaid
+celecoxib,nsaid
+celecoxib hydrochloride,nsaid
+celecoxib sodium,nsaid
+celecoxib potassium,nsaid
+celecoxib extended release,nsaid
+celecoxib sustained release,nsaid
+celecoxib tablet,nsaid
+celecoxib capsule,nsaid
+celecoxib injection,nsaid
+celecoxib oral suspension,nsaid
+mefenamic acid,nsaid
+mefenamic acid hydrochloride,nsaid
+mefenamic acid sodium,nsaid
+mefenamic acid potassium,nsaid
+mefenamic acid extended release,nsaid
+mefenamic acid sustained release,nsaid
+mefenamic acid tablet,nsaid
+mefenamic acid capsule,nsaid
+mefenamic acid injection,nsaid
+mefenamic acid oral suspension,nsaid
+aceclofenac,nsaid
+aceclofenac hydrochloride,nsaid
+aceclofenac sodium,nsaid
+aceclofenac potassium,nsaid
+aceclofenac extended release,nsaid
+aceclofenac sustained release,nsaid
+aceclofenac tablet,nsaid
+aceclofenac capsule,nsaid
+aceclofenac injection,nsaid
+aceclofenac oral suspension,nsaid
+sulfamethoxazole,sulfa
+sulfamethoxazole hydrochloride,sulfa
+sulfamethoxazole sodium,sulfa
+sulfamethoxazole potassium,sulfa
+sulfamethoxazole extended release,sulfa
+sulfamethoxazole sustained release,sulfa
+sulfamethoxazole tablet,sulfa
+sulfamethoxazole capsule,sulfa
+sulfamethoxazole injection,sulfa
+sulfamethoxazole oral suspension,sulfa
+sulfadiazine,sulfa
+sulfadiazine hydrochloride,sulfa
+sulfadiazine sodium,sulfa
+sulfadiazine potassium,sulfa
+sulfadiazine extended release,sulfa
+sulfadiazine sustained release,sulfa
+sulfadiazine tablet,sulfa
+sulfadiazine capsule,sulfa
+sulfadiazine injection,sulfa
+sulfadiazine oral suspension,sulfa
+sulfisoxazole,sulfa
+sulfisoxazole hydrochloride,sulfa
+sulfisoxazole sodium,sulfa
+sulfisoxazole potassium,sulfa
+sulfisoxazole extended release,sulfa
+sulfisoxazole sustained release,sulfa
+sulfisoxazole tablet,sulfa
+sulfisoxazole capsule,sulfa
+sulfisoxazole injection,sulfa
+sulfisoxazole oral suspension,sulfa
+sulfasalazine,sulfa
+sulfasalazine hydrochloride,sulfa
+sulfasalazine sodium,sulfa
+sulfasalazine potassium,sulfa
+sulfasalazine extended release,sulfa
+sulfasalazine sustained release,sulfa
+sulfasalazine tablet,sulfa
+sulfasalazine capsule,sulfa
+sulfasalazine injection,sulfa
+sulfasalazine oral suspension,sulfa
+sulfacetamide,sulfa
+sulfacetamide hydrochloride,sulfa
+sulfacetamide sodium,sulfa
+sulfacetamide potassium,sulfa
+sulfacetamide extended release,sulfa
+sulfacetamide sustained release,sulfa
+sulfacetamide tablet,sulfa
+sulfacetamide capsule,sulfa
+sulfacetamide injection,sulfa
+sulfacetamide oral suspension,sulfa
+ciprofloxacin,fluoroquinolone
+ciprofloxacin hydrochloride,fluoroquinolone
+ciprofloxacin sodium,fluoroquinolone
+ciprofloxacin potassium,fluoroquinolone
+ciprofloxacin extended release,fluoroquinolone
+ciprofloxacin sustained release,fluoroquinolone
+ciprofloxacin tablet,fluoroquinolone
+ciprofloxacin capsule,fluoroquinolone
+ciprofloxacin injection,fluoroquinolone
+ciprofloxacin oral suspension,fluoroquinolone
+levofloxacin,fluoroquinolone
+levofloxacin hydrochloride,fluoroquinolone
+levofloxacin sodium,fluoroquinolone
+levofloxacin potassium,fluoroquinolone
+levofloxacin extended release,fluoroquinolone
+levofloxacin sustained release,fluoroquinolone
+levofloxacin tablet,fluoroquinolone
+levofloxacin capsule,fluoroquinolone
+levofloxacin injection,fluoroquinolone
+levofloxacin oral suspension,fluoroquinolone
+ofloxacin,fluoroquinolone
+ofloxacin hydrochloride,fluoroquinolone
+ofloxacin sodium,fluoroquinolone
+ofloxacin potassium,fluoroquinolone
+ofloxacin extended release,fluoroquinolone
+ofloxacin sustained release,fluoroquinolone
+ofloxacin tablet,fluoroquinolone
+ofloxacin capsule,fluoroquinolone
+ofloxacin injection,fluoroquinolone
+ofloxacin oral suspension,fluoroquinolone
+norfloxacin,fluoroquinolone
+norfloxacin hydrochloride,fluoroquinolone
+norfloxacin sodium,fluoroquinolone
+norfloxacin potassium,fluoroquinolone
+norfloxacin extended release,fluoroquinolone
+norfloxacin sustained release,fluoroquinolone
+norfloxacin tablet,fluoroquinolone
+norfloxacin capsule,fluoroquinolone
+norfloxacin injection,fluoroquinolone
+norfloxacin oral suspension,fluoroquinolone
+moxifloxacin,fluoroquinolone
+moxifloxacin hydrochloride,fluoroquinolone
+moxifloxacin sodium,fluoroquinolone
+moxifloxacin potassium,fluoroquinolone
+moxifloxacin extended release,fluoroquinolone
+moxifloxacin sustained release,fluoroquinolone
+moxifloxacin tablet,fluoroquinolone
+moxifloxacin capsule,fluoroquinolone
+moxifloxacin injection,fluoroquinolone
+moxifloxacin oral suspension,fluoroquinolone
+gatifloxacin,fluoroquinolone
+gatifloxacin hydrochloride,fluoroquinolone
+gatifloxacin sodium,fluoroquinolone
+gatifloxacin potassium,fluoroquinolone
+gatifloxacin extended release,fluoroquinolone
+gatifloxacin sustained release,fluoroquinolone
+gatifloxacin tablet,fluoroquinolone
+gatifloxacin capsule,fluoroquinolone
+gatifloxacin injection,fluoroquinolone
+gatifloxacin oral suspension,fluoroquinolone
